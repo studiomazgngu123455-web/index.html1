@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>🌙 رمضانيات Top Voice - رحلة رمضانية ملحمية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=El+Messiri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a0b2e;
+            --secondary: #7b3fe4;
+            --accent: #ff6b9d;
+            --gold: #ffd700;
+            --whatsapp: #25D366;
+            --cyber-blue: #00f3ff;
+            --light: #f0f8ff;
+            --gradient-1: linear-gradient(135deg, #1a0b2e 0%, #3a1c5e 50%, #1a0b2e 100%);
+            --gradient-2: linear-gradient(45deg, #7b3fe4 0%, #bc13fe 50%, #00f3ff 100%);
+            --glass: rgba(255, 255, 255, 0.08);
+            --glass-border: rgba(255, 255, 255, 0.15);
+            --transition-smooth: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', 'El Messiri', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            background: var(--gradient-1);
+            color: var(--light);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+            padding: 0 0 100px 0;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 20%, rgba(123, 63, 228, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(0, 243, 255, 0.1) 0%, transparent 50%);
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 15px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        /* شريط التنقل */
+        .nav-container {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(26, 11, 46, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px;
+            border-bottom: 1px solid rgba(123, 63, 228, 0.3);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .nav-title {
+            text-align: center;
+            font-size: 1.6rem;
+            font-weight: 700;
+            background: var(--gradient-2);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            padding: 10px 0;
+        }
+        
+        /* الهيدر الرئيسي */
+        .hero-section {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 10px;
+        }
+        
+        .hero-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: var(--gradient-2);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 20px;
+            line-height: 1.3;
+            text-shadow: 0 0 20px rgba(123, 63, 228, 0.3);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--light);
+            margin-bottom: 25px;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+        
+        /* الكارد الرئيسي */
+        .main-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 25px;
+            margin: 20px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .main-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--gradient-2);
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--gradient-2);
+            border-radius: 3px;
+        }
+        
+        /* قسم القواعد */
+        .rules-section {
+            margin: 30px 0;
+        }
+        
+        .rules-box {
+            background: rgba(123, 63, 228, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+            border: 1px solid rgba(123, 63, 228, 0.3);
+        }
+        
+        .rules-list {
+            list-style: none;
+            padding-right: 15px;
+        }
+        
+        .rules-list li {
+            margin-bottom: 15px;
+            padding-right: 25px;
+            position: relative;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        .rules-list li i {
+            color: var(--cyber-blue);
+            position: absolute;
+            right: 0;
+            top: 5px;
+        }
+        
+        /* جدول الفعاليات */
+        .activities-section {
+            margin: 40px 0;
+        }
+        
+        .activities-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        
+        .activity-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 18px;
+            padding: 22px;
+            border: 1px solid rgba(123, 63, 228, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .activity-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--cyber-blue);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .activity-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .activity-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+        }
+        
+        .activity-title {
+            font-size: 1.4rem;
+            color: var(--gold);
+            flex: 1;
+        }
+        
+        .activity-content {
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+        }
+        
+        .activity-goal {
+            color: var(--accent);
+            font-weight: 600;
+            margin: 10px 0;
+            padding-right: 10px;
+            position: relative;
+        }
+        
+        .activity-goal::before {
+            content: '🎯';
+            position: absolute;
+            right: -10px;
+        }
+        
+        .activity-participation {
+            background: rgba(255, 107, 157, 0.1);
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 15px;
+            border-right: 3px solid var(--accent);
+        }
+        
+        /* المكافآت كما طلبت */
+        .prizes-section {
+            margin: 40px 0;
+        }
+        
+        .prize-card {
+            background: rgba(255, 215, 0, 0.1);
+            border-radius: 18px;
+            padding: 25px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            margin-bottom: 20px;
+        }
+        
+        .prize-title {
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .prize-text {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        /* زر واتساب */
+        .whatsapp-floating {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            z-index: 999;
+        }
+        
+        .whatsapp-btn {
+            width: 65px;
+            height: 65px;
+            background: var(--whatsapp);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            animation: pulseWhatsapp 2s infinite;
+            border: none;
+            text-decoration: none;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+        }
+        
+        @keyframes pulseWhatsapp {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        /* الفوتر */
+        .footer {
+            text-align: center;
+            padding: 40px 20px 30px;
+            margin-top: 50px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 25px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, rgba(123, 63, 228, 0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        /* تحسينات للشاشات المتوسطة */
+        @media (min-width: 768px) {
+            .container {
+                max-width: 750px;
+                padding: 20px;
+            }
+            
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .activities-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .container {
+                max-width: 900px;
+            }
+            
+            .hero-title {
+                font-size: 3.2rem;
+            }
+            
+            .activities-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <div class="nav-container">
+        <div class="nav-title">
+            <i class="fas fa-moon"></i>
+            رمضانيات Top Voice
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- الهيدر الرئيسي -->
+        <section class="hero-section">
+            <h1 class="hero-title">🌙 رمضان كريم مع Top Voice🎉</h1>
+            <p class="hero-subtitle">كل سنة وأنتم طيبين وربنا يتقبل منكم الصيام والقيام وصالح الأعمال 😊</p>
+            
+            <div class="main-card">
+                <div class="section-title">
+                    <i class="fas fa-bullhorn"></i>
+                    ابدأ رحلتك الرمضانية الآن!
+                </div>
+                <p style="font-size: 1.2rem; line-height: 1.7; margin-bottom: 20px;">
+                    سارع ف الاشتراك معانا ف رمضانيات Top Voice<br>
+                    حلقات يوميا ولها جوائز كتييير 🎁✨
+                </p>
+            </div>
+        </section>
+
+        <!-- قسم القواعد كما كتبتها -->
+        <section class="rules-section">
+            <div class="main-card">
+                <div class="section-title">
+                    <i class="fas fa-gem"></i>
+                    القواعد والمكافآت
+                </div>
+                
+                <div class="rules-box">
+                    <h3 style="color: var(--cyber-blue); margin-bottom: 15px; font-size: 1.3rem;">📜 القواعد:</h3>
+                    <ul class="rules-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            ع أي وكاله تتخطي عمل 15 حلقه من جدول رمضانيات Top Voice
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            وتجاوز رواتب وكالته 1500$
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            والدعم من هدايا حدث رمضانيات
+                        </li>
+                    </ul>
+                </div>
+                
+                <div style="margin-top: 25px; padding: 20px; background: rgba(255, 215, 0, 0.1); border-radius: 15px; border-right: 3px solid var(--gold);">
+                    <h3 style="color: var(--gold); margin-bottom: 10px; font-size: 1.3rem;">🎯 المكافآت:</h3>
+                    <p style="font-size: 1.2rem; line-height: 1.7;">
+                        سيحصل معنا ع نقاط تتجاوز 280 نقطه ومكافئات يوميه للحاضرين
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- جدول الفعاليات كما كتبتها -->
+        <section class="activities-section">
+            <div class="main-card">
+                <div class="section-title">
+                    <i class="fas fa-calendar-alt"></i>
+                    جدول فعاليات رمضانيات Top Voice
+                </div>
+                
+                <div class="activities-container">
+                    <!-- فعالية 1 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon">1️⃣</div>
+                            <h3 class="activity-title">فوازير رمضانية</h3>
+                        </div>
+                        <div class="activity-content">
+                            <p class="activity-goal">الهدف: طرح فوازير دينية ومعلومات عامة.</p>
+                            <div class="activity-participation">
+                                المشاركة: الأعضاء يتسابقوا في حل الفوازير.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- فعالية 2 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon">2️⃣</div>
+                            <h3 class="activity-title">رمضان الماضي والحاضر</h3>
+                        </div>
+                        <div class="activity-content">
+                            <p class="activity-goal">الهدف: مقارنة ذكريات زمان بأيامنا الحالية.</p>
+                            <div class="activity-participation">
+                                المشاركة: الأعضاء يشاركوا ذكرياتهم وعادات بلادهم.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- فعالية 3 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon">3️⃣</div>
+                            <h3 class="activity-title">خيمة رمضانية</h3>
+                        </div>
+                        <div class="activity-content">
+                            <p class="activity-goal">الهدف: استعراض أشهى الأكلات الرمضانية.</p>
+                            <div class="activity-participation">
+                                المشاركة: شاركنا صورة فطورك أو سحورك مع الوصفة 😋.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- فعالية 4 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon">4️⃣</div>
+                            <h3 class="activity-title">لعبة (مين هو؟)</h3>
+                        </div>
+                        <div class="activity-content">
+                            <p class="activity-goal">الهدف: تخمين الشخصيات الإسلامية والرمضانية.</p>
+                            <div class="activity-participation">
+                                المشاركة: التخمين من خلال وصف بسيط أو صورة.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- فعالية 5 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon">5️⃣</div>
+                            <h3 class="activity-title">فقرة المسحراتي</h3>
+                        </div>
+                        <div class="activity-content">
+                            <p class="activity-goal">الهدف: إحياء تراث كلمات وأشعار المسحراتي.</p>
+                            <div class="activity-participation">
+                                المشاركة: الأعضاء يشاركوا أجمل ما قيل في نداء المسحراتي.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- فعالية 6 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon">6️⃣</div>
+                            <h3 class="activity-title">تحدي الكرم في رمضان</h3>
+                        </div>
+                        <div class="activity-content">
+                            <p class="activity-goal">الهدف: تعزيز روح الدعم والعطاء بين الجميع.</p>
+                            <div class="activity-participation">
+                                الجائزة: يحصل أكثر داعم على لقب "الداعم الكريم" 👑.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- فعالية 7 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon">7️⃣</div>
+                            <h3 class="activity-title">مسلسلات رمضانية</h3>
+                        </div>
+                        <div class="activity-content">
+                            <p class="activity-goal">الهدف: مناقشة الدراما والبرامج الحالية والقديمة.</p>
+                            <div class="activity-participation">
+                                المشاركة: شاركنا رأيك، إيه اللي عجبك وإيه اللي لا؟
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 30px; padding: 20px; background: rgba(123, 63, 228, 0.1); border-radius: 15px;">
+                    <p style="font-size: 1.3rem; color: var(--gold);">
+                        مستنيينكم في أقوى موسم رمضاني على Top Voice! 🌙✨
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الجوائز فقط كما طلبت -->
+        <section class="prizes-section">
+            <div class="main-card">
+                <div class="section-title">
+                    <i class="fas fa-trophy"></i>
+                    الجوائز فقط كما طلبت
+                </div>
+                
+                <div class="prize-card">
+                    <h3 class="prize-title">
+                        <i class="fas fa-gift"></i>
+                        المكافآت المذكورة
+                    </h3>
+                    <div class="prize-text">
+                        <p>فقط الجوائز التي طلبتها:</p>
+                        <ul style="list-style: none; padding-right: 20px; margin-top: 15px;">
+                            <li style="margin-bottom: 12px; padding-right: 25px; position: relative;">
+                                <i class="fas fa-star" style="color: var(--gold); position: absolute; right: 0;"></i>
+                                نقاط تتجاوز 280 نقطه
+                            </li>
+                            <li style="padding-right: 25px; position: relative;">
+                                <i class="fas fa-coins" style="color: var(--gold); position: absolute; right: 0;"></i>
+                                مكافئات يوميه للحاضرين
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التسجيل -->
+        <section class="rules-section">
+            <div class="main-card">
+                <div class="section-title">
+                    <i class="fas fa-user-plus"></i>
+                    كيف تشارك معنا؟
+                </div>
+                
+                <div style="background: rgba(37, 211, 102, 0.1); padding: 20px; border-radius: 15px; border-right: 3px solid var(--whatsapp);">
+                    <h3 style="color: var(--whatsapp); margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                        <i class="fab fa-whatsapp"></i> تواصل معنا عبر واتساب
+                    </h3>
+                    <p style="margin-bottom: 15px;">للتسجيل والمشاركة في فعاليات رمضانيات Top Voice:</p>
+                    <div style="background: rgba(255, 255, 255, 0.1); padding: 15px; border-radius: 10px; text-align: center;">
+                        <p style="font-size: 1.3rem; font-weight: 700; color: white; direction: ltr;">
+                            +20 15 56864346
+                        </p>
+                        <p style="color: rgba(255, 255, 255, 0.8); margin-top: 5px;">رقم واتساب الدعم والتسجيل</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الفوتر -->
+        <footer class="footer">
+            <div style="font-size: 2rem; font-weight: 700; background: var(--gradient-2); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 20px;">
+                Top Voice رمضانيات
+            </div>
+            
+            <p style="font-size: 1.2rem; margin-bottom: 25px; color: rgba(255, 255, 255, 0.8);">
+                انضم إلى أقوى مجتمع رمضاني واستمتع بفعاليات يومية وجوائز خيالية! 🌙✨
+            </p>
+            
+            <div style="color: rgba(255, 255, 255, 0.6); font-size: 0.9rem; line-height: 1.6;">
+                <p>© 2023 Top Voice - جميع الحقوق محفوظة</p>
+                <p style="margin-top: 10px;">تصميم حسب الطلب - خفيف الوزن وسريع التحميل</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- زر واتساب عائم -->
+    <div class="whatsapp-floating">
+        <a href="https://wa.me/201556864346?text=السلام%20عليكم%20🌙%0Aأريد%20الاستفسار%20عن%20فعاليات%20رمضانيات%20Top%20Voice%20والتسجيل%20للمشاركة%20🎉" 
+           target="_blank" class="whatsapp-btn" title="تواصل معنا عبر واتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script>
+        // تأثير بسيط للبطاقات
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.activity-card');
+            
+            cards.forEach(card => {
+                card.addEventListener('click', function() {
+                    this.style.transform = 'translateY(-10px)';
+                    setTimeout(() => {
+                        this.style.transform = 'translateY(-5px)';
+                    }, 300);
+                });
+            });
+            
+            // تحسين تجربة الهاتف
+            document.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    if (this.getAttribute('href') === '#') {
+                        e.preventDefault();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
